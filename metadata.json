@@ -1,0 +1,7 @@
+{
+  "name": "PPR2 GOOD",
+  "description": "Industrial 2D part defect detection system for manufacturing quality control, utilizing unsupervised geometric reasoning and Perfect Pattern Ratio (PPR) analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
